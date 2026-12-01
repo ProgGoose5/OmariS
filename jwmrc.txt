@@ -1,0 +1,137 @@
+<?xml version="1.0"?>
+<JWM>
+
+  <!-- ================= MENÚ PRINCIPAL ================= -->
+  <RootMenu height="18" onroot="4">
+    <Include>~/.jwm/menu</Include>
+    <Restart label="Reiniciar JWM" icon="/usr/share/icons/papirus-antix/48x48/actions/view-refresh.png"/>
+    <Exit label="Salir" confirm="true" icon="/usr/share/icons/papirus-antix/48x48/actions/system-log-out.png"/>
+    <Program label="Apagar" icon="/usr/share/icons/papirus-antix/48x48/actions/system-shutdown.png">sudo poweroff</Program>
+  </RootMenu>
+
+  <RootMenu height="18" onroot="5">
+    <Include>~/.jwm/menu</Include>
+    <Program label="Editor de Texto" icon="/usr/share/icons/papirus-antix/48x48/apps/leafpad.png">leafpad</Program>
+    <Program label="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.png">pcmanfm</Program>
+    <Program label="Youtube" icon="/usr/share/icons/papirus-antix/48x48/apps/youtube.png">falkon https://youtube.com</Program>
+    <Program label="Descargar Imagenes" icon="/usr/share/icons/papirus-antix/48x48/places/folder-images.png">pcmanfm ~/Imágenes</Program>
+    <Program label="Ofimatica" icon="/usr/share/icons/papirus-antix/48x48/apps/libreoffice5.0-base.png">libreoffice --base</Program>
+  </RootMenu>
+
+  <!-- ================= BARRA DE TAREAS ================= -->
+  <Tray x="0" y="-1" height="34" autohide="false">
+
+    <Spacer width="4"/>
+    <TrayButton popup="Opciones" icon="/usr/share/icons/papirus-antix/48x48/apps/supertux.png">root:4</TrayButton>
+    <TrayButton popup="Menu principal" icon="/usr/share/icons/papirus-antix/48x48/apps/system-search.png">root:5</TrayButton>
+    <TrayButton popup="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.png">exec:pcmanfm</TrayButton>
+    <TrayButton popup="Navegador" icon="/usr/share/icons/papirus-antix/48x48/apps/web-browser.png">exec:falkon</TrayButton>
+    <TrayButton popup="Mostrar escritorio" icon="/usr/share/icons/papirus-antix/48x48/places/user-desktop.png">showdesktop</TrayButton>
+    <TrayButton popup="Conexión WiFi" icon="/usr/share/icons/papirus-antix/48x48/status/notification-network-wireless.png">exec:wifi-popup</TrayButton>
+    <Spacer width="2"/>
+
+    <TaskList maxwidth="150"/>
+    <Dock/>
+
+    <Clock format="%H:%M"/>
+  </Tray>
+
+  <!-- ================= ESTILOS VISUALES ================= -->
+  <WindowStyle>
+    <Font>Sans-9:bold</Font>
+    <Width>3</Width>
+    <Height>22</Height>
+    <Active>
+      <Text>#EDEDED</Text>
+      <Title>#000000:#505050</Title>
+      <Background>#272727</Background>
+      <Outline>#000000</Outline>
+    </Active>
+    <Inactive>
+      <Text>#A9A9A9</Text>
+      <Title>#505050:#000000</Title>
+      <Background>#272727</Background>
+      <Outline>#000000</Outline>
+    </Inactive>
+  </WindowStyle>
+
+  <TaskListStyle>
+    <Font>Sans-9:bold</Font>
+    <ActiveForeground>#EDEDED</ActiveForeground>
+    <ActiveBackground>#109567:#202020</ActiveBackground>
+    <Background>#202020:#202020</Background>
+  </TaskListStyle>
+
+  <TrayStyle>
+    <Font>Sans-9:bold</Font>
+    <Foreground>#EDEDED</Foreground>
+    <Background>#202020</Background>
+  </TrayStyle>
+
+  <MenuStyle>
+    <Font>Sans-9:bold</Font>
+    <Foreground>#EDEDED</Foreground>
+    <Background>#202020</Background>
+    <Active>
+      <Foreground>#EDEDED</Foreground>
+      <Background>#109567</Background>
+    </Active>
+  </MenuStyle>
+
+  <PopupStyle>
+    <Font>Sans-9</Font>
+    <Outline>#808080</Outline>
+    <Foreground>#EDEDED</Foreground>
+    <Background>#272727</Background>
+  </PopupStyle>
+
+  <Group>
+    <Class>WifiPopup</Class>
+    <Option>nolist</Option>
+  </Group>
+
+  <!-- ================= ICONOS ================= -->
+  <IconPath>
+    /usr/share/icons/papirus-antix
+    /usr/share/icons/hicolor
+    /usr/share/pixmaps
+  </IconPath>
+
+  <!-- ================= ESCRITORIO ================= -->
+  <Desktops width="2" height="2">
+    <Background type="command">feh --bg-scale /usr/share/antiX/wallpaper/antiX-wallpaper.png</Background>
+  </Desktops>
+
+  <!-- ================= COMPORTAMIENTO ================= -->
+  <DoubleClickDelta>2</DoubleClickDelta>
+  <FocusModel>sloppy</FocusModel>
+  <SnapMode distance="10">border</SnapMode>
+  <MoveMode>opaque</MoveMode>
+  <ResizeMode>opaque</ResizeMode>
+
+  <!-- ================= ATAJOS DE TECLADO ================= -->
+  <Key key="Up">up</Key>
+  <Key key="Down">down</Key>
+  <Key key="Right">right</Key>
+  <Key key="Left">left</Key>
+  <Key key="Return">select</Key>
+  <Key key="Escape">escape</Key>
+
+  <Key mask="A" key="Tab">next</Key>
+  <Key mask="A" key="F4">close</Key>
+  <Key mask="A" key="1">desktop 1</Key>
+  <Key mask="A" key="2">desktop 2</Key>
+  <Key mask="A" key="3">desktop 3</Key>
+  <Key mask="A" key="4">desktop 4</Key>
+  <Key mask="A" key="F2">window</Key>
+  <Key mask="A" key="F10">maximize</Key>
+  <Key mask="A" key="Right">rdesktop</Key>
+  <Key mask="A" key="Left">ldesktop</Key>
+  <Key mask="A" key="Up">udesktop</Key>
+  <Key mask="A" key="Down">ddesktop</Key>
+
+
+<StartupCommand>bash -c '[ -f "$HOME/.config/.jwm-setup-done" ] || { bash "$HOME/.config/jwm-setup.sh"; touch "$HOME/.config/.jwm-setup-done"; }'</StartupCommand>
+
+</JWM>
+
