@@ -93,13 +93,11 @@
   <!-- ================= ICONOS ================= -->
   <IconPath>
     /usr/share/icons/papirus-antix
-    /usr/share/icons/hicolor
-    /usr/share/pixmaps
   </IconPath>
 
   <!-- ================= ESCRITORIO ================= -->
   <Desktops width="2" height="2">
-    <Background type="command">feh --bg-scale /usr/share/antiX/wallpaper/antiX-wallpaper.png</Background>
+    <Background type="command">feh --bg-scale /usr/share/wallpaper/antiX-wallpaper.png</Background>
   </Desktops>
 
   <!-- ================= COMPORTAMIENTO ================= -->
@@ -130,7 +128,6 @@
   <Key mask="A" key="Up">udesktop</Key>
   <Key mask="A" key="Down">ddesktop</Key>
 
-
-<StartupCommand>bash -c '[ -f "$HOME/.config/.jwm-setup-done" ] || { bash "$HOME/.config/jwm-setup.sh"; touch "$HOME/.config/.jwm-setup-done"; }'</StartupCommand>
+<StartupCommand>pgrep -x pnmixer >/dev/null || pnmixer &</StartupCommand>
 
 </JWM>
