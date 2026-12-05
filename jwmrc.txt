@@ -1,33 +1,34 @@
+
 <?xml version="1.0"?>
 <JWM>
 
   <!-- ================= MENÚ PRINCIPAL ================= -->
   <RootMenu height="18" onroot="4">
     <Include>~/.jwm/menu</Include>
-    <Restart label="Reiniciar JWM" icon="/usr/share/icons/Tango/32x32/actions/view-refresh.png"/>
-    <Exit label="Salir" confirm="true" icon="/usr/share/icons/Tango/32x32/actions/system-log-out.png"/>
-    <Program label="Apagar" icon="/usr/share/icons/Tango/32x32/actions/system-shutdown.png">sudo poweroff</Program>
+    <Restart label="Reiniciar JWM" icon="/usr/share/icons/papirus-antix/48x48/actions/view-refresh.png"/>
+    <Exit label="Salir" confirm="true" icon="/usr/share/icons/papirus-antix/48x48/actions/system-log-out.png"/>
+    <Program label="Apagar" icon="/usr/share/icons/papirus-antix/48x48/actions/system-shutdown.png">sudo poweroff</Program>
   </RootMenu>
 
   <RootMenu height="18" onroot="5">
     <Include>~/.jwm/menu</Include>
-    <Program label="Editor de Texto" icon="/usr/share/icons/Tango/32x32/apps/accessories-text-editor.png">leafpad</Program>
-    <Program label="Archivos" icon="/usr/share/icons/Tango/32x32/apps/system-file-manager.png">pcmanfm</Program>
-    <Program label="Youtube" icon="/usr/share/icons/Tango/32x32/apps/internet-web-browser.png">falkon https://youtube.com</Program>
-    <Program label="Descargar Imagenes" icon="/usr/share/icons/Tango/32x32/places/folder-remote.png">pcmanfm ~/Imágenes</Program>
-    <Program label="Ofimatica" icon="/usr/share/icons/Tango/32x32/mimetypes/x-office-document.png">libreoffice --base</Program>
+    <Program label="Editor de Texto" icon="/usr/share/icons/papirus-antix/48x48/apps/leafpad.png">leafpad</Program>
+    <Program label="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.png">pcmanfm</Program>
+    <Program label="Youtube" icon="/usr/share/icons/papirus-antix/48x48/apps/youtube.png">falkon https://youtube.com</Program>
+    <Program label="Descargar Imagenes" icon="/usr/share/icons/papirus-antix/48x48/places/folder-images.png">pcmanfm ~/Imágenes</Program>
+    <Program label="Ofimatica" icon="/usr/share/icons/papirus-antix/48x48/apps/libreoffice5.0-base.png">libreoffice --base</Program>
   </RootMenu>
 
   <!-- ================= BARRA DE TAREAS ================= -->
   <Tray x="0" y="-1" height="34" autohide="false">
 
     <Spacer width="4"/>
-    <TrayButton popup="Opciones" icon="/usr/share/icons/Tango/32x32/categories/preferences-system.png">root:4</TrayButton>
-    <TrayButton popup="Menu principal" icon="/usr/share/icons/Tango/32x32/actions/system-search.png">root:5</TrayButton>
-    <TrayButton popup="Archivos" icon="/usr/share/icons/Tango/32x32/apps/system-file-manager.png">exec:pcmanfm</TrayButton>
-    <TrayButton popup="Navegador" icon="/usr/share/icons/Tango/32x32/apps/internet-web-browser.png">exec:falkon</TrayButton>
-    <TrayButton popup="Mostrar escritorio" icon="/usr/share/icons/Tango/32x32/places/user-desktop.png">showdesktop</TrayButton>
-    <TrayButton popup="Conexión WiFi" icon="/usr/share/icons/Tango/32x32/status/network-wireless.png">exec:wifi-popup</TrayButton>
+    <TrayButton popup="Opciones" icon="/usr/share/icons/papirus-antix/48x48/apps/supertux.png">root:4</TrayButton>
+    <TrayButton popup="Menu principal" icon="/usr/share/icons/papirus-antix/48x48/apps/system-search.png">root:5</TrayButton>
+    <TrayButton popup="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.png">exec:pcmanfm</TrayButton>
+    <TrayButton popup="Navegador" icon="/usr/share/icons/papirus-antix/48x48/apps/web-browser.png">exec:falkon</TrayButton>
+    <TrayButton popup="Mostrar escritorio" icon="/usr/share/icons/papirus-antix/48x48/places/user-desktop.png">showdesktop</TrayButton>
+    <TrayButton popup="Conexión WiFi" icon="/usr/share/icons/papirus-antix/48x48/status/notification-network-wireless.png">exec:wifi-popup</TrayButton>
     <Spacer width="2"/>
 
     <TaskList maxwidth="150"/>
@@ -92,19 +93,8 @@
 
   <!-- ================= ICONOS ================= -->
   <IconPath>
-    /usr/share/icons/Tango/32x32/actions
-    /usr/share/icons/Tango/32x32/apps
-    /usr/share/icons/Tango/32x32/categories
-    /usr/share/icons/Tango/32x32/mimetypes
-    /usr/share/icons/Tango/32x32/places
-    /usr/share/icons/Tango/32x32/status
-    /usr/share/icons/Tango/scalable/actions
-    /usr/share/icons/Tango/scalable/apps
-    /usr/share/icons/Tango/scalable/categories
-    /usr/share/icons/Tango/scalable/mimetypes
-    /usr/share/icons/Tango/scalable/places
-    /usr/share/icons/Tango/scalable/status
-    /usr/share/icons/Tango
+    /usr/share/icons/papirus-antix
+    /usr/share/icons/hicolor
     /usr/share/pixmaps
   </IconPath>
 
@@ -141,6 +131,8 @@
   <Key mask="A" key="Up">udesktop</Key>
   <Key mask="A" key="Down">ddesktop</Key>
 
-  <StartupCommand>bash -c '[ -f "$HOME/.config/.jwm-setup-done" ] || { bash "$HOME/.config/jwm-setup.sh"; touch "$HOME/.config/.jwm-setup-done"; }'</StartupCommand>
+
+<StartupCommand>bash -c '[ -f "$HOME/.config/.jwm-setup-done" ] || { bash "$HOME/.config/jwm-setup.sh"; touch "$HOME/.config/.jwm-setup-done"; }'</StartupCommand>
 
 </JWM>
+
