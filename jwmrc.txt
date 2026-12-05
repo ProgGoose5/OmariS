@@ -13,9 +13,9 @@
     <Include>~/.jwm/menu</Include>
     <Program label="Editor de Texto" icon="/usr/share/icons/papirus-antix/48x48/apps/leafpad.svg">geany</Program>
     <Program label="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.svg">pcmanfm</Program>
-    <Program label="Youtube" icon="/usr/share/icons/papirus-antix/48x48/apps/youtube.svg">falkon https://youtube.com</Program>
-    <Program label="Descargar Imagenes" icon="/usr/share/icons/papirus-antix/48x48/places/folder-images.svg">pcmanfm ~/Imágenes</Program>
-    <Program label="Ofimatica" icon="/usr/share/icons/papirus-antix/48x48/apps/libreoffice5.0-base.svg">libreoffice --base</Program>
+    <Program label="Youtube" icon="/usr/share/icons/papirus-antix/48x48/apps/youtube.svg">simpleyoutube</Program>
+    <Program label="Descargar Imagenes" icon="/usr/share/icons/papirus-antix/48x48/places/folder-images.svg">images-dl</Program>
+    <Program label="Ofimatica" icon="/usr/share/icons/papirus-antix/48x48/apps/X-office-document-Icon.svg">libreoffice --base</Program>
   </RootMenu>
 
   <!-- ================= BARRA DE TAREAS ================= -->
