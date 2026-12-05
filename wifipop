@@ -1,0 +1,12 @@
+#!/bin/bash
+# Iniciar el programa en segundo plano
+wifi-popup &
+
+# Esperar a que aparezca la ventana (--sync se bloqueará hasta encontrarla)
+# Reemplaza "wifi-popup" con el valor real de WM_CLASS de tu programa
+WID=$(xdotool search --sync --onlyvisible --class "wifi-popup" | head -1)
+
+# Calcular coordenadas: esquina inferior izquierda = (posición_x_del_botón, posición_y_del_botón - altura_de_la_ventana)
+# Suponiendo que el botón está en x=100, y=1000, y la altura de la ventana es 400
+# Debes ajustar estos valores según la posición real del botón en tu pantalla
+xdotool windowmove "$WID" 100 600
