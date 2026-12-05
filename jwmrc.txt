@@ -32,8 +32,6 @@
 
     <TaskList maxwidth="150"/>
     <Dock/>
-<TrayButton popup="Volumen" icon="/usr/share/icons/papirus-antix/48x48/status/audio-volume-high.svg">exec:alsamixergui</TrayButton>
-<TrayButton popup="Batería" icon="/usr/share/icons/papirus-antix/48x48/status/battery-good.svg">exec:powersupply-gtk</TrayButton>
     <Clock format="%H:%M"/>
   </Tray>
 
@@ -129,6 +127,5 @@
   <Key mask="A" key="Up">udesktop</Key>
   <Key mask="A" key="Down">ddesktop</Key>
 
-<StartupCommand>exec:pnmixer</StartupCommand>
-
+<StartupCommand>pnmixer & cbatticon</StartupCommand>
 </JWM>
