@@ -4,30 +4,30 @@
   <!-- ================= MENÚ PRINCIPAL ================= -->
   <RootMenu height="18" onroot="4">
     <Include>~/.jwm/menu</Include>
-    <Restart label="Reiniciar JWM" icon="/usr/share/icons/papirus-antix/48x48/actions/view-refresh.png"/>
-    <Exit label="Salir" confirm="true" icon="/usr/share/icons/papirus-antix/48x48/actions/system-log-out.png"/>
-    <Program label="Apagar" icon="/usr/share/icons/papirus-antix/48x48/actions/system-shutdown.png">sudo poweroff</Program>
+    <Restart label="Reiniciar JWM" icon="/usr/share/icons/hicolor/48x48/actions/view-refresh.png"/>
+    <Exit label="Salir" confirm="true" icon="/usr/share/icons/hicolor/48x48/actions/system-log-out.png"/>
+    <Program label="Apagar" icon="/usr/share/icons/hicolor/48x48/actions/system-shutdown.png">sudo poweroff</Program>
   </RootMenu>
 
   <RootMenu height="18" onroot="5">
     <Include>~/.jwm/menu</Include>
-    <Program label="Editor de Texto" icon="/usr/share/icons/papirus-antix/48x48/apps/leafpad.png">leafpad</Program>
-    <Program label="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.png">pcmanfm</Program>
-    <Program label="Youtube" icon="/usr/share/icons/papirus-antix/48x48/apps/youtube.png">falkon https://youtube.com</Program>
-    <Program label="Descargar Imagenes" icon="/usr/share/icons/papirus-antix/48x48/places/folder-images.png">pcmanfm ~/Imágenes</Program>
-    <Program label="Ofimatica" icon="/usr/share/icons/papirus-antix/48x48/apps/libreoffice5.0-base.png">libreoffice --base</Program>
+    <Program label="Editor de Texto" icon="/usr/share/icons/hicolor/48x48/apps/leafpad.png">leafpad</Program>
+    <Program label="Archivos" icon="/usr/share/icons/hicolor/48x48/apps/system-file-manager.png">pcmanfm</Program>
+    <Program label="Youtube" icon="/usr/share/icons/hicolor/48x48/apps/web-browser.png">falkon https://youtube.com</Program>
+    <Program label="Descargar Imagenes" icon="/usr/share/icons/hicolor/48x48/places/folder-images.png">pcmanfm ~/Imágenes</Program>
+    <Program label="Ofimatica" icon="/usr/share/icons/hicolor/48x48/apps/libreoffice-base.png">libreoffice --base</Program>
   </RootMenu>
 
   <!-- ================= BARRA DE TAREAS ================= -->
   <Tray x="0" y="-1" height="34" autohide="false">
 
     <Spacer width="4"/>
-    <TrayButton popup="Opciones" icon="/usr/share/icons/papirus-antix/48x48/apps/supertux.png">root:4</TrayButton>
-    <TrayButton popup="Menu principal" icon="/usr/share/icons/papirus-antix/48x48/apps/system-search.png">root:5</TrayButton>
-    <TrayButton popup="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.png">exec:pcmanfm</TrayButton>
-    <TrayButton popup="Navegador" icon="/usr/share/icons/papirus-antix/48x48/apps/web-browser.png">exec:falkon</TrayButton>
-    <TrayButton popup="Mostrar escritorio" icon="/usr/share/icons/papirus-antix/48x48/places/user-desktop.png">showdesktop</TrayButton>
-    <TrayButton popup="Conexión WiFi" icon="/usr/share/icons/papirus-antix/48x48/status/notification-network-wireless.png">exec:wifi-popup</TrayButton>
+    <TrayButton popup="Opciones" icon="/usr/share/icons/hicolor/48x48/apps/applications-system.png">root:4</TrayButton>
+    <TrayButton popup="Menu principal" icon="/usr/share/icons/hicolor/48x48/actions/system-search.png">root:5</TrayButton>
+    <TrayButton popup="Archivos" icon="/usr/share/icons/hicolor/48x48/apps/system-file-manager.png">exec:pcmanfm</TrayButton>
+    <TrayButton popup="Navegador" icon="/usr/share/icons/hicolor/48x48/apps/web-browser.png">exec:falkon</TrayButton>
+    <TrayButton popup="Mostrar escritorio" icon="/usr/share/icons/hicolor/48x48/places/user-desktop.png">showdesktop</TrayButton>
+    <TrayButton popup="Conexión WiFi" icon="/usr/share/icons/hicolor/48x48/status/network-wireless.png">exec:wifi-popup</TrayButton>
     <Spacer width="2"/>
 
     <TaskList maxwidth="150"/>
@@ -92,7 +92,6 @@
 
   <!-- ================= ICONOS ================= -->
   <IconPath>
-    /usr/share/icons/papirus-antix
     /usr/share/icons/hicolor
     /usr/share/pixmaps
   </IconPath>
@@ -134,4 +133,3 @@
 <StartupCommand>bash -c '[ -f "$HOME/.config/.jwm-setup-done" ] || { bash "$HOME/.config/jwm-setup.sh"; touch "$HOME/.config/.jwm-setup-done"; }'</StartupCommand>
 
 </JWM>
-
