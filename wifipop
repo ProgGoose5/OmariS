@@ -1,12 +1,20 @@
 #!/bin/bash
-# Iniciar el programa en segundo plano
-wifi-popup &
 
-# Esperar a que aparezca la ventana (--sync se bloqueará hasta encontrarla)
-# Reemplaza "wifi-popup" con el valor real de WM_CLASS de tu programa
+# 1. Obtener la posición del ratón (cuando haces clic en el botón, el ratón está sobre el botón)
+eval $(xdotool getmouselocation --shell)
+BTN_X=$X
+BTN_Y=$Y
+
+# 2. Iniciar el programa
+wifi-popup &
+PID=$!
+
+# 3. Esperar a que aparezca la ventana (reemplaza "wifi-popup" con el nombre de clase real de tu ventana)
 WID=$(xdotool search --sync --onlyvisible --class "wifi-popup" | head -1)
 
-# Calcular coordenadas: esquina inferior izquierda = (posición_x_del_botón, posición_y_del_botón - altura_de_la_ventana)
-# Suponiendo que el botón está en x=100, y=1000, y la altura de la ventana es 400
-# Debes ajustar estos valores según la posición real del botón en tu pantalla
-xdotool windowmove "$WID" 100 600
+# 4. Obtener la altura de la ventana
+WIN_H=$(xdotool getwindowgeometry "$WID" | awk '/Geometry:/ {split($2,a,"x"); print a[2]}')
+
+# 5. Calcular coordenadas: esquina inferior izquierda de la ventana = (posición X del botón, posición Y del botón - altura de la ventana)
+# El valor Y aquí es la posición del ratón, la esquina inferior izquierda de la ventana se alineará con la parte superior del botón
+xdotool windowmove "$WID" "$BTN_X" "$((BTN_Y - WIN_H))"
