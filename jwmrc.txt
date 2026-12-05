@@ -15,7 +15,7 @@
     <Program label="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.svg">pcmanfm</Program>
     <Program label="Youtube" icon="/usr/share/icons/papirus-antix/48x48/apps/youtube.svg">simpleyoutube</Program>
     <Program label="Descargar Imagenes" icon="/usr/share/icons/papirus-antix/48x48/places/folder-images.svg">images-dl</Program>
-    <Program label="Ofimatica" icon="/usr/share/icons/papirus-antix/48x48/apps/X-office-document-Icon.svg">libreoffice --base</Program>
+    <Program label="Ofimatica" icon="/usr/share/icons/papirus-antix/48x48/apps/x-office-document.svg">libreoffice --base</Program>
   </RootMenu>
 
   <!-- ================= BARRA DE TAREAS ================= -->
