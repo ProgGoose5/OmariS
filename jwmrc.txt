@@ -11,7 +11,7 @@
 
   <RootMenu height="18" onroot="5">
     <Include>~/.jwm/menu</Include>
-    <Program label="Editor de Texto" icon="/usr/share/icons/papirus-antix/48x48/apps/leafpad.svg">leafpad</Program>
+    <Program label="Editor de Texto" icon="/usr/share/icons/papirus-antix/48x48/apps/leafpad.svg">geany</Program>
     <Program label="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.svg">pcmanfm</Program>
     <Program label="Youtube" icon="/usr/share/icons/papirus-antix/48x48/apps/youtube.svg">falkon https://youtube.com</Program>
     <Program label="Descargar Imagenes" icon="/usr/share/icons/papirus-antix/48x48/places/folder-images.svg">pcmanfm ~/Imágenes</Program>
@@ -22,8 +22,8 @@
   <Tray x="0" y="-1" height="34" autohide="false">
 
     <Spacer width="4"/>
-    <TrayButton popup="Opciones" icon="/usr/share/icons/papirus-antix/48x48/apps/supertux.svg">root:4</TrayButton>
-    <TrayButton popup="Menu principal" icon="/usr/share/icons/papirus-antix/48x48/apps/system-search.svg">root:5</TrayButton>
+    <TrayButton popup="Opciones" icon="/usr/share/icons/papirus-antix/48x48/apps/tux.svg">root:4</TrayButton>
+    <TrayButton popup="Menu principal" icon="/usr/share/icons/papirus-antix/48x48/apps/lynx.svg">root:5</TrayButton>
     <TrayButton popup="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.svg">exec:pcmanfm</TrayButton>
     <TrayButton popup="Navegador" icon="/usr/share/icons/papirus-antix/48x48/apps/web-browser.svg">exec:falkon</TrayButton>
     <TrayButton popup="Mostrar escritorio" icon="/usr/share/icons/papirus-antix/48x48/places/user-desktop.svg">showdesktop</TrayButton>
