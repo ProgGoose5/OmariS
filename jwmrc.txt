@@ -27,7 +27,7 @@
     <TrayButton popup="Archivos" icon="/usr/share/icons/papirus-antix/48x48/apps/system-file-manager.svg">exec:pcmanfm</TrayButton>
     <TrayButton popup="Navegador" icon="/usr/share/icons/papirus-antix/48x48/apps/web-browser.svg">exec:falkon</TrayButton>
     <TrayButton popup="Mostrar escritorio" icon="/usr/share/icons/papirus-antix/48x48/places/user-desktop.svg">showdesktop</TrayButton>
-    <TrayButton popup="Conexión WiFi" icon="/usr/share/icons/papirus-antix/48x48/status/notification-network-wireless.svg">exec:wifipop</TrayButton>
+    <TrayButton popup="Conexión WiFi" icon="/usr/share/icons/papirus-antix/48x48/status/notification-network-wireless.svg">exec:wifi-popup 165 400</TrayButton>
     <Spacer width="2"/>
 
     <TaskList maxwidth="150"/>
